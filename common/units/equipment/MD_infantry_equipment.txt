@@ -293,7 +293,7 @@ equipments = {
 
 		archetype = infantry_weapons_type
 		parent = infantry_weapons_8
-		visual_level = 7
+		visual_level = 8
 
 		reliability = 0.925
 
@@ -319,7 +319,7 @@ equipments = {
 
 		archetype = infantry_weapons_type
 		parent = infantry_weapons_9
-		visual_level = 7
+		visual_level = 9
 
 		reliability = 0.925
 
@@ -345,7 +345,7 @@ equipments = {
 
 		archetype = infantry_weapons_type
 		parent = infantry_weapons_10
-		visual_level = 7
+		visual_level = 10
 
 		reliability = 0.950
 
@@ -371,7 +371,7 @@ equipments = {
 
 		archetype = infantry_weapons_type
 		parent = infantry_weapons_11
-		visual_level = 7
+		visual_level = 11
 
 		reliability = 0.950
 

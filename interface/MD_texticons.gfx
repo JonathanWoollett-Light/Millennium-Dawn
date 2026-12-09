@@ -584,6 +584,12 @@ spriteTypes = {
 		noOfFrames = 2
 	}
 	spriteType = {
+		name = "GFX_unit_infantry_tech_preview_icon_small"
+		texturefile = "gfx/texticons/unit_l_inf_bat_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
 		name = "GFX_unit_category_all_ranger_icon_small"
 		texturefile = "gfx/texticons/unit_l_inf_bat_icon.dds"
 		legacy_lazy_load = no

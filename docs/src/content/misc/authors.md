@@ -258,6 +258,19 @@ The following page is a non-exhaustive list of contributors from over the years 
 - **Owl** - Various monuments from "Landmarks Project Revived"
 - **RTmanfre** - Italian 3D models/textures and other models
 - **LADIRE - Laboratorio di Disegno e Restauro** - [Tomb of Cyrus the Great 3D Model](https://sketchfab.com/3d-models/tomba-di-ciro-ii-il-grande-a-pasargade-iran-5644d98b98e64f958839263cc485bf1f) (CC BY-NC 4.0)
+- **Chernov-Egor** - [Russian soldier](https://sketchfab.com/3d-models/russian-soldier-16037daadcfe4715a4ebce0f2fc6f675) (CC BY 4.0, modified)
+- **fukin70all** - [China-Vietnam Border War Soldiers](https://sketchfab.com/3d-models/china-vietnam-border-war-soldiers-09b1b3c406dd444dae8e1dee3f8e747f) (CC BY 4.0, modified)
+- **Joly_Wood** - [US army Soldier (LowPolyGameReady)](https://sketchfab.com/3d-models/us-army-soldier-lowpolygameready-63e46e92ee754a1da9d0f98083a091b1) (CC BY 4.0, modified)
+- **42manako** - [German Bundeswehr soldier - rigged](https://sketchfab.com/3d-models/german-bundeswehr-soldier-rigged-3d7944fea17b494abf220cc11ddabfd1) (CC BY 4.0, modified)
+- **doctortex** - [US Marine](https://sketchfab.com/3d-models/us-marine-3ef17e7c4a854d6996b23bd96c6469f4) (CC BY 4.0, modified)
+- **DanlyVostok** - [Soldier Full Tactical Gear](https://sketchfab.com/3d-models/soldier-full-tactical-gear-850593a8c7114c188395ba1849a66eb9) (CC BY 4.0, modified)
+- **rajibkc** - [Stealth suit](https://sketchfab.com/3d-models/stealth-suit-a27ef1f5de344660bd423b371d8deb43) (CC BY 4.0, modified)
+- **Elite Big Speakerman** - [Test1](https://sketchfab.com/3d-models/test1-83f026a8664346579a0cba0976d263b7) (CC BY 4.0, modified)
+- **nova3gmai.com** - [Nanosuit Black](https://sketchfab.com/3d-models/nanosuit-black-b633e86fb6bd48629531767bf22a13b1) (CC BY 4.0, modified)
+- **ART_LOLL** - [Sci-Fi Soldier / Futuristic Combat Trooper](https://sketchfab.com/3d-models/sci-fi-soldier-futuristic-combat-trooper-de876bfdce1c47a4aa67670faee7208e) (CC BY 4.0, modified)
+- **Bylan** - [(H2A) Marine](https://sketchfab.com/3d-models/h2a-marine-567e03ba189d439ba1e829854f6fccdb) (CC BY 4.0, modified)
+- **Frostoise** - [ARM-A1](https://sketchfab.com/3d-models/arm-a1-187a36444ab646438cff3ef1f6fa90db), [AR77-90](https://sketchfab.com/3d-models/ar77-90-dafa264a92344b8e98277267b532ba79), [AR-181](https://sketchfab.com/3d-models/ar-181-f32fe06215434fb2a159d29343079a1e) and [AR-H470](https://sketchfab.com/3d-models/ar-h470-4b38c160243743d681d6fdaf3bd77ddb) (CC BY 4.0, modified)
+- **Admiral Tributon** - [MA5C Assault Rifle](https://sketchfab.com/3d-models/ma5c-assault-rifle-d8a2af3c5c684c079667c23e7d8245f0) (CC BY 4.0, modified)
 
 
 # Musicians

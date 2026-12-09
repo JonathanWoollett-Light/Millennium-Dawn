@@ -317,4 +317,25 @@ objectTypes = {
 		name = "SOV_weapon_VSS_mesh"
 		file = "gfx/models/units/weapons/Vintorez.mesh"
 	}
+	# Generic infantry rifles by equipment tier
+	pdxmesh = {
+		name = "MD_weapon_arm_a1_mesh"
+		file = "gfx/models/units/weapons/MD_weapon_arm_a1.mesh"
+	}
+	pdxmesh = {
+		name = "MD_weapon_ar77_90_mesh"
+		file = "gfx/models/units/weapons/MD_weapon_ar77_90.mesh"
+	}
+	pdxmesh = {
+		name = "MD_weapon_ar181_mesh"
+		file = "gfx/models/units/weapons/MD_weapon_ar181.mesh"
+	}
+	pdxmesh = {
+		name = "MD_weapon_arh470_mesh"
+		file = "gfx/models/units/weapons/MD_weapon_arh470.mesh"
+	}
+	pdxmesh = {
+		name = "MD_weapon_ma5c_mesh"
+		file = "gfx/models/units/weapons/MD_weapon_ma5c.mesh"
+	}
 }	

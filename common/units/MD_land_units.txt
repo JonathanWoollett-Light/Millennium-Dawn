@@ -228,6 +228,41 @@ sub_units = {
 		amphibious = { attack = -0.05 }
 
 	}
+
+	# Never enabled: outranks vehicle infantry so infantry weapon techs preview the infantry model first
+	infantry_tech_preview = {
+		sprite = MD_infantry_2
+		map_icon_category = infantry
+		ai_priority = 0
+		priority = 100
+		active = no
+		type = { infantry }
+		group = infantry
+
+		categories = {
+			category_light_infantry
+			category_all_infantry
+			category_army
+		}
+
+		combat_width = 1
+
+		#Size Definitions
+		max_strength = 1
+		max_organisation = 1
+		default_morale = 0.1
+		manpower = 0
+
+		#Misc Abilities
+		training_time = 90
+		weight = 0.5
+		supply_consumption = 0
+
+		need = {
+			infantry_weapons_type = 1
+		}
+	}
+
 	Mot_Inf_Bat = {
 		sprite = MD_motorized
 		map_icon_category = infantry

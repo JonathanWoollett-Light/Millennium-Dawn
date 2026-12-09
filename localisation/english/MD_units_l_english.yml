@@ -21,6 +21,8 @@
 
  L_Inf_Bat: "Light Infantry"
  L_Inf_Bat_desc: "Light Infantry Company without transports. Rarely seen on the modern battlefield, but specialized units in very difficult terrain such as jungle and mountains exist - where they are highly effective. Could also be useful as urban garrisons.\n\n§GDesigner Hint: Light Infantry provide high Organization and strong combat performance in hills, forests, mountains, jungles, marshes, and cities without requiring vehicles. Use them to hold or attack difficult terrain, but expect slow strategic movement and weaker attacks across plains and deserts.§!"
+ infantry_tech_preview: "Infantry"
+ infantry_tech_preview_desc: "Infantry armed with this equipment."
  Mot_Inf_Bat: "Motorized Infantry"
  Mot_Inf_Bat_desc: "Motorized Infantry Company uses all kinds of Utility Vehicles as transport, from pickup trucks to modern mine-resistant vehicles. They provide rapid battlefield mobility where roads and open terrain favor vehicle movement.\n\n§GDesigner Hint: Motorized Infantry provide affordable Speed and good performance in open terrain. Use them to exploit breakthroughs and support fast fronts, but their vehicles increase equipment demand and lose effectiveness in forests, mountains, jungles, marshes, and cities.§!"
  Hvy_Mot_Inf_Bat: "Heavy Motorized Infantry"

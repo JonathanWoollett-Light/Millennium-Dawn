@@ -1318,6 +1318,10 @@ Graphics:
  - Added mipmaps to 126 3D model textures that lacked them and compressed the 52 uncompressed ones.
  - Fixed Artsakh armored infantry and western European tank camouflage models, and removed unused model entries (Issue #5426).
  - Removed 17 unused infantry model definitions for the YUG tag and a nonexistent ARM_gfx culture (Issue #5377).
+ - Generic infantry shows a new model at every infantry equipment tier except 2015, from a 1965 soldier to a 2075 Halo marine.
+ - Infantry equipment techs preview the infantry model, and utility vehicle techs now preview the motorized model.
+ - Generic infantry carries a new rifle at each infantry equipment tier from 2035 to 2075 instead of the M16A2.
+ - Infantry equipment from 2045 to 2075 has its own model tier for each technology instead of sharing the 2035 one.
  - Removed 195 unused infantry weapon model definitions (Issue #5422).
  - Removed 34 unused armored air-assault model definitions with no matching unit type (Issue #5377).
  - Removed 70 unused heavy armor model definitions (Issue #5423).

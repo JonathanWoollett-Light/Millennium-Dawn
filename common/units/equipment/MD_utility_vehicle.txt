@@ -56,6 +56,7 @@ equipments = {
 
 		archetype = util_vehicle_type
 		priority = 5
+		visual_level = 0
 
 		#Misc Abilities
 		maximum_speed = 14.5
@@ -91,6 +92,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_1
 		priority = 5
+		visual_level = 1
 
 		#Misc Abilities
 		maximum_speed = 15
@@ -126,6 +128,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_2
 		priority = 5
+		visual_level = 2
 
 		#Misc Abilities
 		maximum_speed = 15.5
@@ -161,6 +164,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_3
 		priority = 5
+		visual_level = 3
 
 		#Misc Abilities
 		maximum_speed = 16
@@ -196,6 +200,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_4
 		priority = 5
+		visual_level = 4
 
 		#Misc Abilities
 		maximum_speed = 16.5
@@ -231,6 +236,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_5
 		priority = 5
+		visual_level = 5
 
 		#Misc Abilities
 		maximum_speed = 17
@@ -266,6 +272,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_6
 		priority = 5
+		visual_level = 6
 
 		#Misc Abilities
 		maximum_speed = 17.5
@@ -301,6 +308,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_7
 		priority = 5
+		visual_level = 7
 
 		#Misc Abilities
 		maximum_speed = 18
@@ -335,6 +343,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_8
 		priority = 5
+		visual_level = 8
 
 		maximum_speed = 18.5
 		reliability = 0.925
@@ -366,6 +375,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_9
 		priority = 5
+		visual_level = 9
 
 		maximum_speed = 19
 		reliability = 0.925
@@ -397,6 +407,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_10
 		priority = 5
+		visual_level = 10
 
 		maximum_speed = 19.5
 		reliability = 0.925
@@ -428,6 +439,7 @@ equipments = {
 		archetype = util_vehicle_type
 		parent = util_vehicle_11
 		priority = 5
+		visual_level = 11
 
 		maximum_speed = 20
 		reliability = 0.925
@@ -459,6 +471,7 @@ equipments = {
 
 		archetype = util_vehicle_type
 		priority = 5
+		visual_level = 5
 
 		#Misc Abilities
 		maximum_speed = 40
